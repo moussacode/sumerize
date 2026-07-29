@@ -1,0 +1,22 @@
+
+# Environment Python
+venv/
+__pycache__/
+*.pyc
+
+# Variables environnement
+.env
+
+# Modèles téléchargés Hugging Face
+models/
+
+# Fichiers uploadés
+uploads/*
+
+# Cache Hugging Face
+.cache/
+huggingface/
+
+# IDE
+.vscode/
+.idea/
